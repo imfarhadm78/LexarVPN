@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Background circle -->
+    <path
+        android:fillColor="#7C3AED"
+        android:pathData="M54,54m-40,0a40,40 0,1 1,80 0a40,40 0,1 1,-80 0"/>
+    <!-- Shield shape -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,30L54,30c13.25,0 24,10.75 24,24v12c0,13.25 -10.75,24 -24,24h0c-13.25,0 -24,-10.75 -24,-24V54C30,40.75 40.75,30 54,30z"
+        android:fillAlpha="0.9"/>
+    <!-- Lock icon -->
+    <path
+        android:fillColor="#7C3AED"
+        android:pathData="M54,48c-3.31,0 -6,2.69 -6,6v4h-2v12h16V58h-2v-4C62,50.69 59.31,48 56,48zM56,58h-4v-4c0,-2.21 1.79,-4 4,-4s4,1.79 4,4V58z"/>
+</vector>

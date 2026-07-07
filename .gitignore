@@ -1,0 +1,27 @@
+# Local config files (contain secrets - NEVER commit)
+Configwireguard2026-7-7_1-01.conf
+Configwireguard2026-7-7_1-01 (1).conf
+*.conf
+
+# Keystore files (NEVER commit)
+*.jks
+*.keystore
+
+# Android build artifacts
+/build/
+/app/build/
+/.gradle/
+/local.properties
+*.iml
+.idea/
+
+# Encrypted configs (build output - regenerated during CI)
+app/src/main/assets/configs/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.pyc

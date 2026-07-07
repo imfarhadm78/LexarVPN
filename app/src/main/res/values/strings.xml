@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Lexar VPN</string>
+    <string name="import_config">Import Config</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_servers">Servers</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Main Screen -->
+    <string name="connection_status_disconnected">Disconnected</string>
+    <string name="connection_status_connecting">Connecting…</string>
+    <string name="connection_status_connected">Connected</string>
+    <string name="connection_status_error">Error</string>
+    <string name="connect">Connect</string>
+    <string name="disconnect">Disconnect</string>
+    <string name="current_server">Current Server</string>
+    <string name="ping_format">%d ms</string>
+    <string name="no_servers">No servers configured</string>
+
+    <!-- Servers Screen -->
+    <string name="servers_title">Servers</string>
+    <string name="add_server">Add Server</string>
+    <string name="sort_by_ping">Sort by ping</string>
+    <string name="test_ping">Test Ping</string>
+    <string name="server_name_format">%1$s (%2$s)</string>
+
+    <!-- Add Server Screen -->
+    <string name="add_server_title">Add Server</string>
+    <string name="tab_qr_scan">QR Scan</string>
+    <string name="tab_manual">Manual / File</string>
+    <string name="scan_qr_code">Scan QR Code</string>
+    <string name="grant_camera_permission">Grant Camera Permission</string>
+    <string name="import_file">Import File</string>
+    <string name="select_config_file">Select Config File</string>
+    <string name="config_name_hint">Server Name</string>
+    <string name="select_engine">Select Engine</string>
+    <string name="wireguard_engine">WireGuard</string>
+    <string name="amneziawg_engine">AmneziaWG</string>
+    <string name="save_config">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="invalid_config">Invalid configuration</string>
+    <string name="config_saved">Config saved</string>
+    <string name="config_already_exists">Config already exists</string>
+    <string name="please_enter_name">Please enter a name</string>
+
+    <!-- Settings Screen -->
+    <string name="settings_title">Settings</string>
+    <string name="split_tunneling">Split Tunneling</string>
+    <string name="split_tunneling_desc">Choose apps to bypass VPN</string>
+    <string name="default_engine">Default Engine</string>
+    <string name="about">About</string>
+    <string name="version_format">Version %1$s</string>
+    <string name="security_note">Configs are encrypted at rest. This hardens against extraction, not absolute prevention.</string>
+
+    <!-- Split Tunneling -->
+    <string name="split_tunnel_title">Select Apps</string>
+    <string name="search_apps">Search apps…</string>
+    <string name="all_apps_selected">All apps use VPN</string>
+    <string name="some_apps_excluded">%1$d apps excluded from VPN</string>
+
+    <!-- Splash -->
+    <string name="splash_secure">Secure Connection</string>
+    <string name="splash_fast">Lightning Fast</string>
+    <string name="splash_private">Your Privacy Matters</string>
+
+    <!-- Notifications -->
+    <string name="vpn_notification_channel">VPN Connection</string>
+    <string name="vpn_connected_notification">VPN Connected</string>
+    <string name="vpn_disconnected_notification">VPN Disconnected</string>
+
+    <!-- Errors -->
+    <string name="error_vpn_permission">VPN permission denied</string>
+    <string name="error_connection_failed">Connection failed</string>
+    <string name="error_config_decrypt">Failed to decrypt config</string>
+    <string name="error_unknown">Unknown error</string>
+</resources>
