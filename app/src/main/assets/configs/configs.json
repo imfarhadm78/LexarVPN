@@ -1,0 +1,12 @@
+[
+  {
+    "name": "Lexar Server 1",
+    "engine": "WIREGUARD",
+    "encryptedFile": "Configwireguard2026-7-7_1-01.enc"
+  },
+  {
+    "name": "Lexar Server 2",
+    "engine": "AMNEZIAWG",
+    "encryptedFile": "Configwireguard2026-7-7_1-01 (1).enc"
+  }
+]
